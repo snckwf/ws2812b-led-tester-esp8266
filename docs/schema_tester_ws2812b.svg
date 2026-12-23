@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1800" height="1200" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" font-weight="bold">Tester WS2812B — schema di cablaggio</text>
+<text x="30" y="64" font-size="13" fill="#444">Schema a blocchi (non topografico). Fucsia = +12 V, rosso = +5 V, nero = GND alimentatore, nero tratteggiato = GND LED dopo lo shunt, arancio = 3,3 V, colori = segnali.</text>
+<rect x="40" y="110" width="190" height="64" rx="6" fill="#eef3fb" stroke="#1f3a6e" stroke-width="1.5"/>
+<text x="135.0" y="128" font-size="12.5" font-weight="bold" fill="#1f3a6e" text-anchor="middle">Jack DC 12 V (retro)</text>
+<circle cx="230" cy="144" r="4.5" fill="#1f3a6e"/>
+<text x="220" y="148" font-size="12" fill="#000" text-anchor="end">+ centrale</text>
+<circle cx="230" cy="168" r="4.5" fill="#1f3a6e"/>
+<text x="220" y="172" font-size="12" fill="#000" text-anchor="end">− esterno</text>
+<text x="40" y="190" font-size="10.5" fill="#444" text-anchor="start">Alimentatore 12 V 2 A, centro positivo</text>
+<text x="40" y="205" font-size="10.5" fill="#444" text-anchor="start">(verifica col tester prima!)</text>
+<rect x="420" y="110" width="190" height="64" rx="6" fill="#eef3fb" stroke="#1f3a6e" stroke-width="1.5"/>
+<text x="515.0" y="128" font-size="12.5" font-weight="bold" fill="#1f3a6e" text-anchor="middle">Step-down LM2596</text>
+<circle cx="420" cy="144" r="4.5" fill="#1f3a6e"/>
+<text x="430" y="148" font-size="12" fill="#000" text-anchor="start">IN+</text>
+<circle cx="420" cy="168" r="4.5" fill="#1f3a6e"/>
+<text x="430" y="172" font-size="12" fill="#000" text-anchor="start">IN−</text>
+<text x="420" y="190" font-size="10.5" fill="#444" text-anchor="start">tarato a 5,0 V PRIMA di collegare il resto</text>
+<text x="420" y="205" font-size="10.5" fill="#444" text-anchor="start">trimmer dal foro "5V ADJ" del retro</text>
+<circle cx="610" cy="144" r="4.5" fill="#1f3a6e"/>
+<text x="600" y="148" font-size="12" fill="#000" text-anchor="end">OUT+</text>
+<circle cx="610" cy="168" r="4.5" fill="#1f3a6e"/>
+<text x="600" y="172" font-size="12" fill="#000" text-anchor="end">OUT−</text>
+<polyline points="230,144 318,144" fill="none" stroke="#c2185b" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="318,133 318,155 338,144" fill="#333"/>
+<line x1="339" y1="133" x2="339" y2="155" stroke="#333" stroke-width="3"/>
+<text x="330" y="114" font-size="10.5" fill="#333" text-anchor="middle" font-weight="bold">1N5822</text>
+<text x="330" y="128" font-size="9.5" fill="#666" text-anchor="middle">fascia → LM2596</text>
+<polyline points="340,144 420,144" fill="none" stroke="#c2185b" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="230,168 420,168" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="700,90 700,900" fill="none" stroke="#d22" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="740,168 740,900" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+<text x="692" y="228" font-size="13" fill="#d22" text-anchor="end" font-weight="bold">+5 V</text>
+<text x="748" y="228" font-size="13" fill="#111" text-anchor="start" font-weight="bold">GND</text>
+<polyline points="610,144 700,144" fill="none" stroke="#d22" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="700" cy="144" r="5" fill="#d22"/>
+<polyline points="610,168 740,168" fill="none" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="740" cy="168" r="5" fill="#111"/>
+<rect x="380" y="300" width="230" height="208" rx="6" fill="#eef3fb" stroke="#1f3a6e" stroke-width="1.5"/>
+<text x="495.0" y="318" font-size="12.5" font-weight="bold" fill="#1f3a6e" text-anchor="middle">NodeMCU ESP8266 (ESP-12E)</text>
+<circle cx="610" cy="334" r="4.5" fill="#1f3a6e"/>
+<text x="600" y="338" font-size="12" fill="#000" text-anchor="end">VIN</text>
+<text x="388" y="338" font-size="10" fill="#666" text-anchor="start">5 V dall'LM2596</text>
+<circle cx="610" cy="358" r="4.5" fill="#1f3a6e"/>
+<text x="600" y="362" font-size="12" fill="#000" text-anchor="end">GND</text>
+<circle cx="610" cy="382" r="4.5" fill="#1f3a6e"/>
+<text x="600" y="386" font-size="12" fill="#000" text-anchor="end">3V3</text>
+<text x="388" y="386" font-size="10" fill="#666" text-anchor="start">uscita 3,3 V</text>
+<circle cx="610" cy="406" r="4.5" fill="#1f3a6e"/>
+<text x="600" y="410" font-size="12" fill="#000" text-anchor="end">D4</text>
+<text x="388" y="410" font-size="10" fill="#666" text-anchor="start">GPIO2 · dati LED</text>
+<circle cx="610" cy="430" r="4.5" fill="#1f3a6e"/>
+<text x="600" y="434" font-size="12" fill="#000" text-anchor="end">D5</text>
+<text x="388" y="434" font-size="10" fill="#666" text-anchor="start">GPIO14 · MODO</text>
+<circle cx="610" cy="454" r="4.5" fill="#1f3a6e"/>
+<text x="600" y="458" font-size="12" fill="#000" text-anchor="end">D6</text>
+<text x="388" y="458" font-size="10" fill="#666" text-anchor="start">GPIO12 · SU</text>
+<circle cx="610" cy="478" r="4.5" fill="#1f3a6e"/>
+<text x="600" y="482" font-size="12" fill="#000" text-anchor="end">D7</text>
+<text x="388" y="482" font-size="10" fill="#666" text-anchor="start">GPIO13 · GIÙ</text>
+<circle cx="610" cy="502" r="4.5" fill="#1f3a6e"/>
+<text x="600" y="506" font-size="12" fill="#000" text-anchor="end">A0</text>
+<text x="388" y="506" font-size="10" fill="#666" text-anchor="start">ADC 0-3,3 V</text>
+<text x="380" y="524" font-size="10.5" fill="#444" text-anchor="start">USB solo per programmare: il 5 V arriva da VIN</text>
+<text x="380" y="539" font-size="10.5" fill="#444" text-anchor="start">LED blu (GPIO2) lampeggia coi dati: normale</text>
+<polyline points="610,334 700,334" fill="none" stroke="#d22" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="700" cy="334" r="5" fill="#d22"/>
+<polyline points="610,358 740,358" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="740" cy="358" r="5" fill="#111"/>
+<line x1="650" y1="334" x2="650" y2="342.0" stroke="#d22" stroke-width="2.4"/>
+<line x1="650" y1="350.0" x2="650" y2="358" stroke="#111" stroke-width="2.4"/>
+<line x1="640" y1="342.0" x2="660" y2="342.0" stroke="#222" stroke-width="3"/>
+<line x1="640" y1="350.0" x2="660" y2="350.0" stroke="#222" stroke-width="3"/>
+<text x="664" y="350.0" font-size="10.5" fill="#333" text-anchor="start"></text>
+<circle cx="650" cy="334" r="5" fill="#d22"/>
+<circle cx="650" cy="358" r="5" fill="#111"/>
+<text x="650" y="324" font-size="10" fill="#333" text-anchor="middle">100 nF</text>
+<rect x="900" y="240" width="240" height="160" rx="6" fill="#eef3fb" stroke="#1f3a6e" stroke-width="1.5"/>
+<text x="1020.0" y="258" font-size="12.5" font-weight="bold" fill="#1f3a6e" text-anchor="middle">74AHCT125 (traslatore 3,3 → 5 V)</text>
+<circle cx="900" cy="274" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="278" font-size="12" fill="#000" text-anchor="start">14 VCC</text>
+<circle cx="900" cy="298" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="302" font-size="12" fill="#000" text-anchor="start">7 GND</text>
+<circle cx="900" cy="322" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="326" font-size="12" fill="#000" text-anchor="start">1 1OE</text>
+<text x="1132" y="326" font-size="10" fill="#666" text-anchor="end">a GND = attivo</text>
+<circle cx="900" cy="346" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="350" font-size="12" fill="#000" text-anchor="start">2 1A</text>
+<circle cx="900" cy="370" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="374" font-size="12" fill="#000" text-anchor="start">4·10·13 OE</text>
+<text x="1132" y="374" font-size="10" fill="#666" text-anchor="end">a +5 V (spenti)</text>
+<circle cx="900" cy="394" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="398" font-size="12" fill="#000" text-anchor="start">5·9·12 A</text>
+<text x="1132" y="398" font-size="10" fill="#666" text-anchor="end">a GND</text>
+<circle cx="1140" cy="346" r="4.5" fill="#1f3a6e"/>
+<text x="1130" y="350" font-size="12" fill="#000" text-anchor="end">1Y 3</text>
+<polyline points="700,274 900,274" fill="none" stroke="#d22" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="700" cy="274" r="5" fill="#d22"/>
+<polyline points="740,298 900,298" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="740" cy="298" r="5" fill="#111"/>
+<polyline points="740,322 900,322" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="740" cy="322" r="5" fill="#111"/>
+<polyline points="700,370 900,370" fill="none" stroke="#d22" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="700" cy="370" r="5" fill="#d22"/>
+<polyline points="740,394 900,394" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="740" cy="394" r="5" fill="#111"/>
+<line x1="870" y1="274" x2="870" y2="282.0" stroke="#d22" stroke-width="2.4"/>
+<line x1="870" y1="290.0" x2="870" y2="298" stroke="#111" stroke-width="2.4"/>
+<line x1="860" y1="282.0" x2="880" y2="282.0" stroke="#222" stroke-width="3"/>
+<line x1="860" y1="290.0" x2="880" y2="290.0" stroke="#222" stroke-width="3"/>
+<text x="884" y="290.0" font-size="10.5" fill="#333" text-anchor="start"></text>
+<circle cx="870" cy="274" r="5" fill="#d22"/>
+<circle cx="870" cy="298" r="5" fill="#111"/>
+<text x="866" y="264" font-size="10" fill="#333" text-anchor="end">100 nF</text>
+<polyline points="610,406 820,406 820,346 900,346" fill="none" stroke="#1b5e20" stroke-width="2.8" stroke-linejoin="round"/>
+<circle cx="610" cy="406" r="5" fill="#1b5e20"/>
+<circle cx="900" cy="346" r="5" fill="#1b5e20"/>
+<rect x="900" y="450" width="240" height="112" rx="6" fill="#eef3fb" stroke="#1f3a6e" stroke-width="1.5"/>
+<text x="1020.0" y="468" font-size="12.5" font-weight="bold" fill="#1f3a6e" text-anchor="middle">Pulsanti 12×12 (pannello sopra)</text>
+<circle cx="900" cy="484" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="488" font-size="12" fill="#000" text-anchor="start">MODO</text>
+<circle cx="900" cy="508" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="512" font-size="12" fill="#000" text-anchor="start">SU</text>
+<circle cx="900" cy="532" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="536" font-size="12" fill="#000" text-anchor="start">GIÙ</text>
+<circle cx="900" cy="556" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="560" font-size="12" fill="#000" text-anchor="start">GND comune</text>
+<text x="900" y="578" font-size="10.5" fill="#444" text-anchor="start">ogni pulsante: un piedino al GPIO, l'altro a GND</text>
+<text x="900" y="593" font-size="10.5" fill="#444" text-anchor="start">INPUT_PULLUP: niente resistenze esterne</text>
+<polyline points="610,430 880,430 880,484 900,484" fill="none" stroke="#911eb4" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="610" cy="430" r="5" fill="#911eb4"/>
+<circle cx="900" cy="484" r="5" fill="#911eb4"/>
+<polyline points="610,454 860,454 860,508 900,508" fill="none" stroke="#1e88e5" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="610" cy="454" r="5" fill="#1e88e5"/>
+<circle cx="900" cy="508" r="5" fill="#1e88e5"/>
+<polyline points="610,478 840,478 840,532 900,532" fill="none" stroke="#f032e6" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="610" cy="478" r="5" fill="#f032e6"/>
+<circle cx="900" cy="532" r="5" fill="#f032e6"/>
+<polyline points="740,556 900,556" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="740" cy="556" r="5" fill="#111"/>
+<rect x="900" y="620" width="240" height="88" rx="6" fill="#eef3fb" stroke="#1f3a6e" stroke-width="1.5"/>
+<text x="1020.0" y="638" font-size="12.5" font-weight="bold" fill="#1f3a6e" text-anchor="middle">Potenziometro 10 k lin. (luminosità)</text>
+<circle cx="900" cy="654" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="658" font-size="12" fill="#000" text-anchor="start">estremo 1</text>
+<text x="1132" y="658" font-size="10" fill="#666" text-anchor="end">→ 3V3</text>
+<circle cx="900" cy="678" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="682" font-size="12" fill="#000" text-anchor="start">cursore</text>
+<text x="1132" y="682" font-size="10" fill="#666" text-anchor="end">→ A0</text>
+<circle cx="900" cy="702" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="706" font-size="12" fill="#000" text-anchor="start">estremo 2</text>
+<text x="1132" y="706" font-size="10" fill="#666" text-anchor="end">→ GND</text>
+<text x="900" y="724" font-size="10.5" fill="#444" text-anchor="start">A0 della NodeMCU ha già il partitore per 0-3,3 V:</text>
+<text x="900" y="739" font-size="10.5" fill="#444" text-anchor="start">estremi SOLO tra 3V3 e GND, mai a 5 V</text>
+<polyline points="610,382 800,382 800,654 900,654" fill="none" stroke="#ff9900" stroke-width="2.8" stroke-linejoin="round"/>
+<circle cx="610" cy="382" r="5" fill="#ff9900"/>
+<circle cx="900" cy="654" r="5" fill="#ff9900"/>
+<polyline points="610,502 780,502 780,678 900,678" fill="none" stroke="#2a9d8f" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="610" cy="502" r="5" fill="#2a9d8f"/>
+<circle cx="900" cy="678" r="5" fill="#2a9d8f"/>
+<polyline points="740,702 900,702" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="740" cy="702" r="5" fill="#111"/>
+<rect x="900" y="780" width="280" height="112" rx="6" fill="#eef3fb" stroke="#1f3a6e" stroke-width="1.5"/>
+<text x="1040.0" y="798" font-size="12.5" font-weight="bold" fill="#1f3a6e" text-anchor="middle">Voltmetro / amperometro DC (frontale)</text>
+<circle cx="900" cy="814" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="818" font-size="12" fill="#000" text-anchor="start">rosso sottile</text>
+<text x="1172" y="818" font-size="10" fill="#666" text-anchor="end">alimentazione</text>
+<circle cx="900" cy="838" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="842" font-size="12" fill="#000" text-anchor="start">nero sottile</text>
+<text x="1172" y="842" font-size="10" fill="#666" text-anchor="end">GND alim.</text>
+<circle cx="900" cy="862" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="866" font-size="12" fill="#000" text-anchor="start">giallo</text>
+<text x="1172" y="866" font-size="10" fill="#666" text-anchor="end">misura V</text>
+<circle cx="900" cy="886" r="4.5" fill="#1f3a6e"/>
+<text x="910" y="890" font-size="12" fill="#000" text-anchor="start">nero grosso</text>
+<text x="1172" y="890" font-size="10" fill="#666" text-anchor="end">shunt −</text>
+<text x="900" y="908" font-size="10.5" fill="#444" text-anchor="start">shunt sul NEGATIVO: misura solo la corrente dei LED</text>
+<text x="900" y="923" font-size="10.5" fill="#444" text-anchor="start">GND di NodeMCU e 74AHCT125 PRIMA dello shunt</text>
+<circle cx="1180" cy="886" r="4.5" fill="#1f3a6e"/>
+<text x="1190" y="878" font-size="11.5" fill="#000" text-anchor="start" font-weight="bold">rosso grosso (shunt +)</text>
+<polyline points="700,814 900,814" fill="none" stroke="#d22" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="700" cy="814" r="5" fill="#d22"/>
+<polyline points="740,838 900,838" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="740" cy="838" r="5" fill="#111"/>
+<polyline points="700,862 900,862" fill="none" stroke="#e6b800" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="700" cy="862" r="5" fill="#e6b800"/>
+<polyline points="740,886 900,886" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="740" cy="886" r="5" fill="#111"/>
+<rect x="1380" y="300" width="220" height="88" rx="6" fill="#eef3fb" stroke="#1f3a6e" stroke-width="1.5"/>
+<text x="1490.0" y="318" font-size="12.5" font-weight="bold" fill="#1f3a6e" text-anchor="middle">Morsettiera a molla 3 poli (frontale)</text>
+<circle cx="1380" cy="334" r="4.5" fill="#1f3a6e"/>
+<text x="1390" y="338" font-size="12" fill="#000" text-anchor="start">+5V</text>
+<text x="1592" y="338" font-size="10" fill="#666" text-anchor="end">leva rossa</text>
+<circle cx="1380" cy="358" r="4.5" fill="#1f3a6e"/>
+<text x="1390" y="362" font-size="12" fill="#000" text-anchor="start">DIN</text>
+<text x="1592" y="362" font-size="10" fill="#666" text-anchor="end">leva bianca</text>
+<circle cx="1380" cy="382" r="4.5" fill="#1f3a6e"/>
+<text x="1390" y="386" font-size="12" fill="#000" text-anchor="start">GND</text>
+<text x="1592" y="386" font-size="10" fill="#666" text-anchor="end">terza leva</text>
+<polyline points="700,90 1360,90 1360,334 1380,334" fill="none" stroke="#d22" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="700" cy="90" r="5" fill="#d22"/>
+<text x="1030" y="82" font-size="11" fill="#d22" text-anchor="middle" font-weight="bold">+5 V verso la morsettiera (filo da 1 mm², corto)</text>
+<polyline points="1140,346 1200,346" fill="none" stroke="#1b5e20" stroke-width="2.8" stroke-linejoin="round"/>
+<rect x="1203" y="339" width="34" height="14" rx="5" fill="#e9d29a" stroke="#7a5a20"/>
+<rect x="1211" y="339" width="3" height="14" fill="#f80"/>
+<rect x="1217" y="339" width="3" height="14" fill="#f80"/>
+<rect x="1223" y="339" width="3" height="14" fill="#a52a2a"/>
+<text x="1220" y="335" font-size="10" fill="#7a5a20" text-anchor="middle">330 Ω</text>
+<polyline points="1237,346 1270,346 1270,358 1380,358" fill="none" stroke="#1b5e20" stroke-width="2.8" stroke-linejoin="round"/>
+<circle cx="1140" cy="346" r="5" fill="#1b5e20"/>
+<circle cx="1380" cy="358" r="5" fill="#1b5e20"/>
+<polyline points="1180,886 1320,886 1320,382 1380,382" fill="none" stroke="#111" stroke-width="5" stroke-dasharray="10,6" stroke-linejoin="round"/>
+<circle cx="1380" cy="382" r="5" fill="#111"/>
+<text x="1330" y="640" font-size="12" fill="#111" text-anchor="start" font-weight="bold">GND LED</text>
+<text x="1330" y="656" font-size="10.5" fill="#444" text-anchor="start">(dopo lo shunt)</text>
+<circle cx="1600" cy="334" r="4.5" fill="#1f3a6e"/>
+<text x="1680" y="338" font-size="11.5" fill="#000" text-anchor="start" font-weight="bold">→ +5V striscia</text>
+<circle cx="1600" cy="358" r="4.5" fill="#1f3a6e"/>
+<text x="1680" y="362" font-size="11.5" fill="#000" text-anchor="start" font-weight="bold">→ DIN striscia</text>
+<circle cx="1600" cy="382" r="4.5" fill="#1f3a6e"/>
+<text x="1680" y="386" font-size="11.5" fill="#000" text-anchor="start" font-weight="bold">→ GND striscia</text>
+<polyline points="1600,334 1625,334 1625,450" fill="none" stroke="#d22" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="1600,382 1655,382 1655,450" fill="none" stroke="#111" stroke-width="2.6" stroke-dasharray="10,6" stroke-linejoin="round"/>
+<line x1="1640" y1="450" x2="1640" y2="471.0" stroke="#d22" stroke-width="2.4"/>
+<line x1="1640" y1="479.0" x2="1640" y2="500" stroke="#111" stroke-width="2.4"/>
+<line x1="1630" y1="471.0" x2="1650" y2="471.0" stroke="#222" stroke-width="3"/>
+<path d="M1630,483.0 Q1640,477.0 1650,483.0" fill="none" stroke="#222" stroke-width="3"/>
+<text x="1626" y="469.0" font-size="12" fill="#d22" text-anchor="end" font-weight="bold">+</text>
+<text x="1654" y="479.0" font-size="10.5" fill="#333" text-anchor="start"></text>
+<polyline points="1625,450 1640,450" fill="none" stroke="#d22" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="1640,500 1655,500 1655,450" fill="none" stroke="#111" stroke-width="2.6" stroke-dasharray="10,6" stroke-linejoin="round"/>
+<text x="1640" y="524" font-size="11" fill="#333" text-anchor="middle" font-weight="bold">1000 µF 35 V</text>
+<text x="1640" y="540" font-size="10" fill="#555" text-anchor="middle">saldato sui faston</text>
+<text x="1640" y="554" font-size="10" fill="#555" text-anchor="middle">(+ sul +5V)</text>
+<rect x="1660" y="300" width="130" height="110" rx="6" fill="#fff4e6" stroke="#c2410c" stroke-width="1.2" opacity="0.5"/>
+<text x="1725" y="432" font-size="10.5" fill="#c2410c" text-anchor="middle" font-weight="bold">striscia / anello</text>
+<text x="1725" y="446" font-size="10.5" fill="#c2410c" text-anchor="middle" font-weight="bold">/ pannello WS2812B</text>
+<text x="40" y="1000" font-size="12.5" font-weight="bold">Note:</text>
+<text x="40" y="1020" font-size="12.5" font-weight="normal">• Ordine di montaggio: tara l'LM2596 a 5,0 V (solo jack + diodo + LM2596 collegati, tester sull'uscita) PRIMA di collegare NodeMCU, 74AHCT125 e LED.</text>
+<text x="40" y="1040" font-size="12.5" font-weight="normal">• Il diodo 1N5822 in serie sul +12 V protegge dall'alimentatore con polarità invertita (perde ~0,4 V: l'LM2596 regola comunque a 5,0 V).</text>
+<text x="40" y="1060" font-size="12.5" font-weight="normal">• La corrente dei LED va presa dal bus +5 V dell'LM2596, mai dal pin 3V3/VIN della NodeMCU o dall'USB. Fili +5V/GND LED: almeno 0,75-1 mm².</text>
+<text x="40" y="1080" font-size="12.5" font-weight="normal">• 74AHCT125 alimentato a 5 V: legge 3,3 V come livello alto e porta DIN a 5 V. Pin 1 (1OE) a GND; 4, 10, 13 a +5 V; 5, 9, 12 a GND; 100 nF tra 14 e 7.</text>
+<text x="40" y="1100" font-size="12.5" font-weight="normal">• Resistenza 330 Ω in serie su DIN, vicino alla morsettiera. Condensatore 1000 µF 35 V tra +5V e GND della morsettiera (rispetta la polarità).</text>
+<text x="40" y="1120" font-size="12.5" font-weight="normal">• Voltmetro/amperometro: il filo rosso sottile alimenta lo strumento (5 V va bene; se lo strumento non si accende sotto 4,5 V usa il +12 V dopo il diodo).</text>
+<text x="40" y="1140" font-size="12.5" font-weight="normal">• Pulsanti su D5/D6/D7 con INPUT_PULLUP verso GND; potenziometro tra 3V3 e GND, cursore su A0. Niente fusibile (scelta di progetto).</text>
+<text x="40" y="1160" font-size="12.5" font-weight="normal">• Firmware: A:\Arduino\Sketch\tester_ws2812b\tester_ws2812b.ino (NeoPixelBus UART1 su D4/GPIO2, limite software 1,8 A).</text>
+</svg>
