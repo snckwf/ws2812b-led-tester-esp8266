@@ -7,7 +7,7 @@
 
 ![WS2812B LED strip tester with ESP8266](images/cover.png)
 
-> 🚧 **Work in progress.** Design complete, prototype not yet built. The enclosure is checked in CAD (no collisions between parts and modules, no supports needed) and the firmware compiles with no errors and no warnings, but the tester **has not been printed or tested on real hardware yet**. Images are renders of the 3D model. **Check the module dimensions with calipers before printing** (list below). Photos and fixes will follow.
+> Design complete, prototype not yet built. The enclosure is checked in CAD (no collisions between parts and modules, no supports needed) and the firmware compiles with no errors and no warnings, but the tester **has not been printed or tested on real hardware yet**. Images are renders of the 3D model. **Check the module dimensions with calipers before printing** (list below). Photos and fixes will follow.
 
 A bench tester for **WS2812B strips, rings and panels**. Clamp the strip into the spring terminals on the front, pick a colour with a button and read on the panel meter **how much voltage and current the LEDs are drawing**. An **ESP8266 NodeMCU** drives the LEDs and serves a web page, so the tester can also be used from a phone. It runs from a 12 V adapter; an **LM2596** buck module makes the 5 V for the LEDs, and its trimmer can be adjusted from outside through a hole in the back while reading the voltage on the display.
 
